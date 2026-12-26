@@ -1,6 +1,7 @@
 # Week 01 — Weekly Task
 
-##Commands Used
+## 
+Commands Used
 Created the `ros2_workspace` directory structure, populated the required files, and documented the output using Ubuntu terminal commands:
 
 - `mkdir` / `cd`: Created and navigated the workspace folders (`src`, `logs`, `config`).
@@ -36,4 +37,4 @@ Configuration files will be placed here.
 ```
 
 4. Terminal Screenshot
-![tree output](screenshots/tree-output.png)
+![tree output](screenshots/tree-output.png.png)
